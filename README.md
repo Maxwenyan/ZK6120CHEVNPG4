@@ -1,4 +1,10 @@
-# 广州公交 ZK6120CHEVNPG4
+<h1 align="center" style="font-size:30px;">广州公交 ZK6120CHEVNPG4</h1>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%B8%80%E5%B7%B4%E5%A3%AB.png width=25%/>
+<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%BA%8C%E5%B7%B4%E5%A3%AB.png width=25%/>
+<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%B8%89%E5%B7%B4%E5%A3%AB.png width=25%/>
+<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E5%B7%B4%E5%A3%AB%E9%9B%86%E5%9B%A2.png width=25%/>
+</div>
 
 ## 介绍
 
@@ -52,5 +58,10 @@
 | 新穗巴士 | XS | 0106-0125 | 20 | 尾翼版 |
 | 溢通巴士 | 2 | 15268-15286 | 19 | 部分车辆在后期更改为**二汽蛋奶涂装**以及**广州巴士集团涂装**|
 
-*数字来自公开资料，仅供参考。*
+*数字来自公开资料，仅供参考*
 
+### 写在最后
+
+本追加包目前只是半成品，甚至只是开始建模，目前这个仓库里面只是半成品模型，也许完成模型之后我会再提交一次修改
+
+同时为了各位开发者的方便，这次连原模型亦同样开放，大家可以使用**Blender5.0.1或以上**版本打开并自行进行贴图/建模等的修改
