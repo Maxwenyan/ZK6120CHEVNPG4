@@ -1,10 +1,9 @@
 <h1 align="center" style="font-size:30px;">广州公交 ZK6120CHEVNPG4</h1>
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
-<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%B8%80%E5%B7%B4%E5%A3%AB.png width=25%/>
-<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%BA%8C%E5%B7%B4%E5%A3%AB.png width=25%/>
-<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E7%AC%AC%E4%B8%89%E5%B7%B4%E5%A3%AB.png width=25%/>
-<img src=https://raw.githubusercontent.com/Maxwenyan/ZK6120CHEVNPG4/refs/heads/main/Icons/%E5%B7%B4%E5%A3%AB%E9%9B%86%E5%9B%A2.png width=25%/>
-</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Icons/layout_1x4_dark.svg">
+  <img src="Icons/layout_1x4.svg" alt="广州公交 第一 第二 第三 巴士集团" width="100%">
+</picture>
 
 ## 介绍
 
